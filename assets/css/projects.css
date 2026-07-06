@@ -1,0 +1,565 @@
+/* ==================================================
+   PROJECTS PAGE REDESIGN STYLES
+   Mechanical Engineering Student Showcase
+================================================== */
+
+/* Hero Section Visuals */
+.projects-hero {
+  padding: 4rem 0 3rem;
+  position: relative;
+  border-bottom: 1px solid var(--border-metal);
+  margin-bottom: 3rem;
+}
+
+.hero-visual-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  background: rgba(18, 60, 105, 0.15);
+  border: 1px dashed var(--blueprint-blue);
+  border-radius: 4px;
+  align-items: center;
+  font-family: var(--font-tech);
+  font-size: 0.8rem;
+  color: #2ed1d1;
+  letter-spacing: 1px;
+}
+
+.visual-tag {
+  background: rgba(31, 122, 122, 0.25);
+  border: 1px solid var(--teal);
+  padding: 4px 10px;
+  border-radius: 2px;
+  color: #2ed1d1;
+  font-weight: 600;
+}
+
+.visual-tag.orange {
+  background: rgba(255, 138, 31, 0.2);
+  border-color: var(--safety-orange);
+  color: var(--safety-orange);
+}
+
+.visual-line {
+  flex: 1;
+  min-width: 50px;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, var(--steel-grey) 0, var(--steel-grey) 4px, transparent 4px, transparent 8px);
+  opacity: 0.5;
+}
+
+/* Featured Project Card (Predictive Maintenance) */
+.featured-project-container {
+  margin-bottom: 4rem;
+}
+
+.featured-project {
+  background: var(--bg-card);
+  border: 1px solid var(--safety-orange);
+  border-left: 5px solid var(--safety-orange);
+  border-radius: 6px;
+  padding: 3rem;
+  position: relative;
+  box-shadow: 0 10px 30px var(--shadow-soft);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.featured-project.expanded {
+  background: #0f141d;
+  border-color: var(--safety-orange);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85);
+}
+
+.featured-project .project-status {
+  background: rgba(249, 115, 22, 0.15);
+  border: 1px solid var(--safety-orange);
+  color: var(--safety-orange);
+  font-family: var(--font-tech);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 2px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.featured-project h2 {
+  font-size: 2.3rem;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+  font-family: var(--font-heading);
+}
+
+.featured-project .project-subtitle {
+  font-family: var(--font-tech);
+  font-size: 1.1rem;
+  color: var(--industrial-yellow);
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.featured-project .project-desc {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 900px;
+  margin-bottom: 1.5rem;
+}
+
+.why-matters {
+  background: var(--bg-secondary);
+  border-left: 4px solid var(--industrial-yellow);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0 2rem;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.why-matters strong {
+  color: var(--industrial-yellow);
+  font-family: var(--font-tech);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Showcase Grid */
+.project-showcase {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+  margin-bottom: 5rem;
+  align-items: start;
+}
+
+.project-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-metal);
+  border-radius: 6px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 16px var(--shadow-soft);
+}
+
+.project-card:last-child:nth-child(odd) {
+  grid-column: span 2;
+}
+
+/* Visual Differentiation Themes */
+.card-water { border-top: 3px solid var(--robotics-cyan); }
+.card-construction { border-top: 3px solid var(--industrial-yellow); }
+.card-nano { border-top: 3px solid #00a6b4; }
+.card-safety { border-top: 3px solid var(--safety-orange); }
+.card-metallurgy { border-top: 3px solid var(--blueprint-blue); }
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--robotics-cyan);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.project-card.expanded {
+  grid-column: span 2;
+  border-color: var(--safety-orange);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85);
+  background: #0f141d;
+}
+
+.project-status {
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(31, 122, 122, 0.2);
+  border: 1px solid var(--teal);
+  color: #2ed1d1;
+  font-family: var(--font-tech);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 2px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.25rem;
+}
+
+.project-card.expanded .project-status {
+  background: rgba(255, 138, 31, 0.2);
+  border-color: var(--safety-orange);
+  color: var(--safety-orange);
+}
+
+.project-card h3 {
+  font-size: 1.75rem;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  font-family: var(--font-heading);
+}
+
+.project-subtitle {
+  font-family: var(--font-tech);
+  font-size: 0.95rem;
+  color: var(--amber);
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+.project-summary {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  margin-bottom: 1.75rem;
+}
+
+/* Tags & Chips */
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.tag {
+  background: rgba(15, 47, 74, 0.06);
+  border: 1px solid var(--border-metal);
+  color: var(--steel-dark);
+  font-family: var(--font-tech);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+
+.tag.highlight {
+  border-color: var(--robotics-cyan);
+  color: var(--robotics-cyan);
+  background: rgba(0, 166, 180, 0.1);
+}
+
+.tag.orange {
+  border-color: var(--safety-orange);
+  color: var(--safety-orange);
+  background: rgba(249, 115, 22, 0.15);
+}
+
+/* Buttons */
+.card-actions {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(35, 43, 51, 0.12);
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn-toggle {
+  background: transparent;
+  border: 1px solid var(--safety-orange);
+  color: var(--safety-orange);
+  padding: 0.75rem 1.75rem;
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border-radius: 2px;
+}
+
+.btn-toggle:hover {
+  background: var(--safety-orange);
+  color: #fff;
+}
+
+.project-card.expanded .btn-toggle,
+.featured-project.expanded .btn-toggle {
+  background: var(--safety-orange);
+  color: #fff;
+}
+
+/* Expandable Details Area */
+.project-details {
+  display: none;
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 2px dashed rgba(249, 115, 22, 0.3);
+  animation: fadeIn 0.4s ease;
+}
+
+.project-card.expanded .project-details,
+.featured-project.expanded .project-details {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Detailed Overview Blocks */
+.detail-block {
+  margin-bottom: 2.5rem;
+}
+
+.detail-block h4 {
+  font-family: var(--font-tech);
+  font-size: 1.1rem;
+  color: var(--safety-orange);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.detail-block h4::before {
+  content: '//';
+  color: var(--steel-grey);
+}
+
+.detail-block p {
+  color: var(--text-main);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.detail-block ul, .detail-block ol {
+  margin-left: 1.5rem;
+  margin-top: 0.8rem;
+  color: var(--text-main);
+  line-height: 1.8;
+}
+
+.detail-block li {
+  margin-bottom: 0.5rem;
+}
+
+/* Component & Metric Mini Cards */
+.detail-grid, .metric-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.metric-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-metal);
+  border-left: 3px solid var(--robotics-cyan);
+  padding: 1rem 1.25rem;
+  border-radius: 3px;
+}
+
+.metric-card.orange {
+  border-left-color: var(--safety-orange);
+}
+
+.metric-card.cyan {
+  border-left-color: var(--robotics-cyan);
+}
+
+.metric-label {
+  font-family: var(--font-tech);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.3rem;
+}
+
+.metric-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-main);
+  font-family: var(--font-heading);
+}
+
+.component-list, .detail-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.component-item {
+  background: rgba(15, 47, 74, 0.08);
+  border: 1px solid var(--border-metal);
+  color: var(--steel-dark);
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.component-item::before {
+  content: '▪';
+  color: var(--safety-orange);
+}
+
+/* Sensor Chips & Lab Techniques */
+.sensor-grid, .lab-technique-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.tech-chip {
+  background: rgba(0, 166, 180, 0.12);
+  border: 1px solid var(--robotics-cyan);
+  color: var(--robotics-cyan);
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  padding: 8px 14px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.tech-chip::before {
+  content: '▲';
+  font-size: 0.7rem;
+  color: var(--safety-orange);
+}
+
+/* Method Timeline */
+.method-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+  border-left: 2px solid var(--blueprint-blue);
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.timeline-step {
+  position: relative;
+  color: var(--text-main);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.timeline-step::before {
+  content: '';
+  position: absolute;
+  left: -1.75rem;
+  top: 0.4rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--safety-orange);
+  border: 2px solid var(--bg-card);
+}
+
+.timeline-step strong {
+  color: var(--industrial-yellow);
+  font-family: var(--font-tech);
+}
+
+/* Future Case Study Note */
+.case-study-note {
+  background: rgba(249, 115, 22, 0.12);
+  border: 1px solid var(--safety-orange);
+  color: var(--text-main);
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  padding: 1rem 1.25rem;
+  border-radius: 4px;
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.case-study-note::before {
+  content: 'ℹ';
+  background: var(--safety-orange);
+  color: #fff;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* Engineering Themes Strip */
+.engineering-themes-strip {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-metal);
+  border-radius: 4px;
+  padding: 3rem;
+  margin-bottom: 4rem;
+  text-align: center;
+  box-shadow: 0 4px 16px var(--shadow-soft);
+}
+
+.engineering-themes-strip h3 {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: var(--text-main);
+  margin-bottom: 1.5rem;
+}
+
+.themes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.theme-pill {
+  background: rgba(0, 166, 180, 0.12);
+  border: 1px solid var(--robotics-cyan);
+  color: var(--robotics-cyan);
+  font-family: var(--font-tech);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 50px;
+  letter-spacing: 1px;
+}
+
+.theme-pill.orange {
+  background: rgba(249, 115, 22, 0.15);
+  border-color: var(--safety-orange);
+  color: var(--safety-orange);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 992px) {
+  .project-showcase {
+    grid-template-columns: 1fr;
+  }
+  .project-card.expanded {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-project {
+    padding: 1.75rem;
+  }
+  .project-card {
+    padding: 1.5rem;
+  }
+  .detail-grid, .metric-grid, .sensor-grid, .lab-technique-grid {
+    grid-template-columns: 1fr;
+  }
+  .featured-project h2 {
+    font-size: 1.75rem;
+  }
+}

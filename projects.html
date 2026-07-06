@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Projects | Aaditya Bardhan Portfolio</title>
+  <meta name="description" content="A curated showcase of Aaditya Bardhan’s mechanical engineering projects across prototype development, sustainability, nanomaterials research, and AI-based predictive maintenance.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/projects.css">
+</head>
+<body>
+  <!-- Dynamic Mechanical Motion Background -->
+  <div class="robotics-mech-bg mechanical-bg mechanical-motion-bg" aria-hidden="true">
+    <div class="blueprint-grid-layer blueprint-layer bg-blueprint-grid"></div>
+    <div class="conveyor-motion-layer conveyor-lines bg-conveyor-lines"></div>
+
+    <!-- Phase 5: SVG Gear System -->
+    <svg class="gear-system bg-gear-orbit machine-assembly bg-machine-image" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="450" cy="450" r="380" stroke="rgba(31, 95, 139, 0.25)" stroke-width="2" stroke-dasharray="12 6" fill="none" />
+      <circle cx="450" cy="450" r="360" stroke="rgba(0, 166, 180, 0.3)" stroke-width="1" fill="none" />
+      <g class="gear-main rotating-gear-main" style="transform-origin: 450px 450px;">
+        <circle cx="450" cy="450" r="280" stroke="#68727f" stroke-width="3" fill="none" />
+        <circle cx="450" cy="450" r="250" stroke="#1f5f8b" stroke-width="2" stroke-dasharray="20 10" fill="none" />
+        <circle cx="450" cy="450" r="220" stroke="#68727f" stroke-width="4" fill="none" />
+        <path d="M 440 160 L 460 160 L 465 140 L 435 140 Z M 440 740 L 460 740 L 465 760 L 435 760 Z M 160 440 L 160 460 L 140 465 L 140 435 Z M 740 440 L 740 460 L 760 465 L 760 435 Z M 245 245 L 260 260 L 250 270 L 235 255 Z M 640 640 L 655 655 L 665 645 L 650 630 Z M 245 655 L 260 640 L 270 650 L 255 665 Z M 640 260 L 655 245 L 665 255 L 650 270 Z" fill="#68727f" />
+        <line x1="450" y1="180" x2="450" y2="720" stroke="rgba(104, 114, 127, 0.3)" stroke-width="2" />
+        <line x1="180" y1="450" x2="720" y2="450" stroke="rgba(104, 114, 127, 0.3)" stroke-width="2" />
+        <circle cx="450" cy="450" r="80" stroke="#f97316" stroke-width="2" fill="none" />
+      </g>
+      <g class="gear-small rotating-gear-small" style="transform-origin: 220px 220px;">
+        <circle cx="220" cy="220" r="110" stroke="#00a6b4" stroke-width="2" stroke-dasharray="15 8" fill="none" />
+        <circle cx="220" cy="220" r="85" stroke="#68727f" stroke-width="3" fill="none" />
+        <circle cx="220" cy="220" r="30" stroke="#f97316" stroke-width="1.5" fill="none" />
+        <line x1="220" y1="135" x2="220" y2="305" stroke="#68727f" stroke-width="1.5" />
+        <line x1="135" y1="220" x2="305" y2="220" stroke="#68727f" stroke-width="1.5" />
+      </g>
+      <g class="rolling-cylinder" style="transform-origin: 680px 680px;">
+        <circle cx="680" cy="680" r="130" stroke="#68727f" stroke-width="3" fill="none" />
+        <circle cx="680" cy="680" r="100" stroke="#1f5f8b" stroke-width="2" stroke-dasharray="10 5" fill="none" />
+        <circle cx="680" cy="680" r="40" stroke="#f97316" stroke-width="2" fill="none" />
+        <line x1="680" y1="550" x2="680" y2="810" stroke="#68727f" stroke-width="2" />
+        <line x1="550" y1="680" x2="810" y2="680" stroke="#68727f" stroke-width="2" />
+      </g>
+    </svg>
+
+    <!-- Phase 6: Robotic Arm SVG System -->
+    <svg class="robotic-arm-system bg-roller-system" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+      <!-- Base & Mounting Pedestal -->
+      <path d="M 150 550 L 250 550 L 230 500 L 170 500 Z" fill="rgba(35, 43, 51, 0.4)" stroke="#1f5f8b" stroke-width="2" />
+      <circle cx="200" cy="500" r="25" fill="rgba(0, 166, 180, 0.2)" stroke="#00a6b4" stroke-width="2" />
+      
+      <!-- Lower Arm Segment (Pivots at Base) -->
+      <g class="robot-arm-segment" style="transform-origin: 200px 500px;">
+        <line x1="200" y1="500" x2="380" y2="340" stroke="#68727f" stroke-width="12" stroke-linecap="round" />
+        <line x1="200" y1="500" x2="380" y2="340" stroke="#1f5f8b" stroke-width="4" stroke-linecap="round" stroke-dasharray="15 10" />
+        <circle cx="380" cy="340" r="20" fill="rgba(249, 115, 22, 0.3)" stroke="#f97316" stroke-width="2" />
+        
+        <!-- Upper Arm Segment (Pivots at Elbow) -->
+        <g class="robot-arm-segment" style="transform-origin: 380px 340px;">
+          <line x1="380" y1="340" x2="560" y2="280" stroke="#68727f" stroke-width="10" stroke-linecap="round" />
+          <line x1="380" y1="340" x2="560" y2="280" stroke="#00a6b4" stroke-width="3" stroke-linecap="round" />
+          <circle cx="560" cy="280" r="16" fill="rgba(31, 95, 139, 0.4)" stroke="#1f5f8b" stroke-width="2" />
+          
+          <!-- End Effector / Gripper Assembly -->
+          <path d="M 560 280 L 610 260 L 630 270 L 610 290 Z" fill="none" stroke="#f97316" stroke-width="3" />
+          <line x1="610" y1="260" x2="640" y2="245" stroke="#f97316" stroke-width="3" stroke-linecap="round" />
+          <line x1="610" y1="290" x2="640" y2="305" stroke="#f97316" stroke-width="3" stroke-linecap="round" />
+          <circle cx="625" cy="275" r="4" fill="#00a6b4" />
+        </g>
+      </g>
+      <!-- Reference Grid & Cad Coordinates -->
+      <line x1="100" y1="550" x2="700" y2="550" stroke="rgba(31, 95, 139, 0.4)" stroke-width="2" stroke-dasharray="8 8" />
+      <text x="580" y="240" fill="#f97316" font-family="monospace" font-size="12" letter-spacing="1">END-EFFECTOR // POS-LOCK</text>
+    </svg>
+
+    <!-- Floating Engineering Labels -->
+    <div class="floating-label label-rpm label-1">RPM // 1440.0 [SYNC]</div>
+    <div class="floating-label label-torque label-2">TORQUE // 450.5 NM</div>
+    <div class="floating-label label-load label-3">LOAD // 88.2% [NOMINAL]</div>
+    <div class="floating-label label-cad label-4">CAD // SOLIDS // v4.2</div>
+    <div class="floating-label label-prototype label-material">PROTOTYPE // ZR-SIO4 // M250</div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-badge">AB // MECH-ENG</span>
+        <span class="logo-text">Aaditya <span>Bardhan</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="achievements.html" class="nav-link">Achievements</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    
+    <!-- Projects Hero Section -->
+    <section class="projects-hero reveal active">
+      <div class="hero-status-pill">
+        <span class="status-dot"></span>
+        <span>PORTFOLIO SHOWCASE // MECHANICAL & INDUSTRIAL SYSTEMS</span>
+      </div>
+      <h1 class="hero-title">Engineering Projects</h1>
+      <div class="hero-role" style="color: var(--amber); font-family: var(--font-tech); margin-bottom: 1rem;">Mechanical Prototypes | Materials Research | Predictive Maintenance | Sustainability</div>
+      <p class="hero-desc" style="max-width: 850px;">
+        A curated showcase of Aaditya Bardhan’s mechanical engineering projects across prototype development, sustainability, nanomaterials research, and AI-based predictive maintenance. Each project reflects practical engineering thinking, team collaboration, and a focus on solving real-world problems.
+      </p>
+      
+      <div class="hero-badges" style="margin-top: 1.5rem;">
+        <span class="tech-tag orange">Mechanical Prototypes</span>
+        <span class="tech-tag amber">Materials Engineering</span>
+        <span class="tech-tag">Predictive Maintenance</span>
+        <span class="tech-tag orange">Sustainability</span>
+        <span class="tech-tag">Machine Health Monitoring</span>
+        <span class="tech-tag">Team Leadership</span>
+      </div>
+
+      <!-- CSS Industrial Visual Panel -->
+      <div class="hero-visual-panel">
+        <span class="visual-tag orange">PROTOTYPE</span>
+        <span class="visual-line"></span>
+        <span class="visual-tag">MATERIALS</span>
+        <span class="visual-line"></span>
+        <span class="visual-tag orange">MAINTENANCE</span>
+        <span class="visual-line"></span>
+        <span class="visual-tag">SYSTEMS</span>
+        <span class="visual-line"></span>
+        <span style="color: var(--text-muted); font-size: 0.75rem;">CAD DIMENSIONS // 30×20×30 CM // GRADE A-3.98</span>
+      </div>
+    </section>
+
+    <!-- SECTION 1 — FEATURED MAIN PROJECT -->
+    <section class="featured-project-container reveal">
+      <div class="featured-project" id="card-pred-maint">
+        <span class="project-status">Major Project | Overview Added</span>
+        <h2>Predictive Maintenance in Steel Plant</h2>
+        <span class="project-subtitle">ML-Based Failure Prediction for Furnaces, Rolling Mills, and Conveyors</span>
+        
+        <p class="project-desc">
+          An AI-based predictive maintenance framework for steel plant equipment that uses synthetic sensor data, machine condition monitoring, and a CNN-BiLSTM-Attention model to predict machine failure probability and support proactive maintenance decisions.
+        </p>
+
+        <div class="why-matters">
+          <strong>Why It Matters:</strong> This project will connect mechanical engineering knowledge with industrial data, machine health monitoring, and practical maintenance decision-making.
+        </div>
+
+        <div class="project-tags">
+          <span class="tag highlight">Predictive Maintenance</span>
+          <span class="tag">Steel Plant</span>
+          <span class="tag">Rolling Mills</span>
+          <span class="tag">Conveyors</span>
+          <span class="tag">Furnaces</span>
+          <span class="tag highlight">Sensor Data</span>
+          <span class="tag">CNN</span>
+          <span class="tag">BiLSTM</span>
+          <span class="tag">Attention Mechanism</span>
+          <span class="tag highlight">Dashboard</span>
+          <span class="tag">Industry 4.0</span>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn-toggle" aria-expanded="false" data-target="details-pred-maint">View Overview</button>
+        </div>
+
+        <!-- Expanded Details Area -->
+        <div class="project-details" id="details-pred-maint">
+          <div class="detail-block">
+            <h4>Overview</h4>
+            <p>This major project focuses on developing an AI-based predictive maintenance framework for steel plant equipment such as furnaces, rolling mills, conveyors, pumps, compressors, and drive systems. The system is designed to monitor machine health, detect degradation patterns, estimate failure probability, and assist maintenance teams in taking proactive decisions.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Problem</h4>
+            <p>Steel plant machinery works continuously under harsh operating conditions such as high temperature, heavy mechanical load, vibration, high rotational speed, and pressure variation. Unexpected equipment failure can cause production stoppage, higher maintenance cost, safety risks, and reduced operational efficiency.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Need</h4>
+            <p>Traditional reactive maintenance repairs machines after failure, while preventive maintenance follows fixed schedules that may cause unnecessary servicing. Predictive maintenance uses actual machine condition data to identify faults before failure and support better maintenance planning.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Sensor Parameters Monitored</h4>
+            <div class="sensor-grid">
+              <span class="tech-chip">Temperature</span>
+              <span class="tech-chip">Vibration</span>
+              <span class="tech-chip">Motor current</span>
+              <span class="tech-chip">RPM</span>
+              <span class="tech-chip">Pressure</span>
+              <span class="tech-chip">Acoustic signal</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Dataset</h4>
+            <p>Since real-time industrial data was not available, a synthetic dataset was generated to represent healthy and degraded machine conditions. The dataset simulates realistic industrial behavior and supports model development, testing, and demonstration.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Model Architecture</h4>
+            <p>The project uses a hybrid deep learning architecture designed to handle multi-sensor time-series signals:</p>
+            <div class="component-list">
+              <span class="component-item">CNN for automatic feature extraction from sensor data</span>
+              <span class="component-item">BiLSTM for learning temporal degradation trends</span>
+              <span class="component-item">Attention Mechanism for focusing on the most influential sensor signals</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Dashboard Decision Support System</h4>
+            <p>The project includes a dashboard concept for maintenance decision support with industrial visual monitoring capabilities:</p>
+            <div class="detail-list">
+              <span class="component-item">Real-time sensor trend visualization</span>
+              <span class="component-item">Failure probability gauge</span>
+              <span class="component-item">Fault identification panel</span>
+              <span class="component-item">Maintenance recommendation module</span>
+              <span class="component-item">Correlation heatmap</span>
+              <span class="component-item">Scenario simulation</span>
+              <span class="component-item">Dataset export functionality</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Outcome</h4>
+            <p>The framework demonstrates how AI, machine condition monitoring, synthetic data, and dashboard-based insights can support predictive maintenance in steel plant environments. It connects mechanical engineering knowledge with Industry 4.0, industrial AI, and reliability-focused maintenance planning.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Aaditya’s Role & Contribution</h4>
+            <p><strong>Major project contributor along with Preetham N.</strong> Worked on the project concept, steel plant equipment failure context, synthetic data approach, machine health parameters, predictive maintenance workflow, and presentation of an AI-based maintenance framework for mechanical systems.</p>
+          </div>
+
+          <div class="case-study-note">
+            A full detailed case study page for this project will be built separately.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — ACADEMIC PROJECT GRID (3 PROJECTS) -->
+    <section class="project-showcase reveal">
+      
+      <!-- PROJECT CARD 1 — PUSHKARAM -->
+      <div class="project-card card-water" id="card-pushkaram">
+        <div>
+          <span class="project-status">Completed Prototype | Team Head</span>
+          <h3>Floating Garbage Collector – Pushkaram</h3>
+          <span class="project-subtitle">Solar-Powered Mechanical Prototype for Surface Water Cleaning</span>
+          
+          <p class="project-summary">
+            Pushkaram is a floating garbage collector prototype designed to remove surface-level waste from water bodies using a low-cost and sustainable mechanical system.
+          </p>
+
+          <div class="project-tags">
+            <span class="tag highlight">Mechanical Prototype</span>
+            <span class="tag">Water Cleaning</span>
+            <span class="tag highlight">Solar Power</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">Sustainability</span>
+            <span class="tag highlight">Team Leadership</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn-toggle" aria-expanded="false" data-target="details-pushkaram">View Overview</button>
+        </div>
+
+        <!-- Expanded Details Area -->
+        <div class="project-details" id="details-pushkaram">
+          <div class="detail-block">
+            <h4>Overview</h4>
+            <p>Pushkaram is a floating garbage collector prototype developed to clean floating waste from the surface of water bodies. The system uses a front slanted nozzle to guide waste, a suction motor to pull waste inward, propellers for movement, hollow cylindrical tubes for buoyancy, and a permeable garbage collection bin that drains water while retaining solid waste.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Problem</h4>
+            <p>Surface waste in rivers, lakes, and other water bodies creates pollution, health risks for workers, and danger to aquatic life. Manual cleaning requires direct contact with waste and can be unsafe. Pushkaram was designed to make water-surface cleaning cheaper, easier, safer, and more sustainable.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Solution</h4>
+            <p>The prototype floats on water, moves using propellers, collects waste through a front nozzle, and stores it in a detachable permeable bin. Solar energy supports the power system, making the design more sustainable for small-scale cleaning applications.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Working Mechanism</h4>
+            <ol>
+              <li>Solar energy is collected through a 20W solar panel.</li>
+              <li>Energy is stored in a 12V, 1200mAh Li-ion battery.</li>
+              <li>The battery powers the propeller motors and suction motor.</li>
+              <li>Rear propellers push the device forward.</li>
+              <li>Floating waste enters through the slanted front nozzle.</li>
+              <li>The suction motor helps pull waste inward.</li>
+              <li>Waste passes through a flap and enters the garbage bin.</li>
+              <li>The permeable bin drains water and retains solid waste.</li>
+              <li>A bin-level sensor concept can detect when the bin is filled.</li>
+              <li>The device can be brought back and the detachable bin can be emptied.</li>
+            </ol>
+          </div>
+
+          <div class="detail-block">
+            <h4>Prototype Metrics & Specifications</h4>
+            <div class="detail-grid">
+              <div class="metric-card orange">
+                <div class="metric-label">Dimensions</div>
+                <div class="metric-value">30 × 20 × 30 cm</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Estimated Cost</div>
+                <div class="metric-value">₹5,420</div>
+              </div>
+              <div class="metric-card orange">
+                <div class="metric-label">Power Source</div>
+                <div class="metric-value">20W Solar / 12V Li-ion</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Team Role</div>
+                <div class="metric-value">Team Head</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Key Components</h4>
+            <div class="component-list">
+              <span class="component-item">20W, 12V Polycrystalline Solar Panel</span>
+              <span class="component-item">12V, 1200mAh Li-ion Battery</span>
+              <span class="component-item">Arduino Uno R3</span>
+              <span class="component-item">ESP-01 ESP8266 Wi-Fi Module</span>
+              <span class="component-item">200 RPM Gear Motor</span>
+              <span class="component-item">2 DC Motors</span>
+              <span class="component-item">2 Propeller Fans</span>
+              <span class="component-item">Suction Motor</span>
+              <span class="component-item">Hollow Cylindrical Tubes</span>
+              <span class="component-item">Permeable Garbage Mesh</span>
+              <span class="component-item">PVC Pipes</span>
+              <span class="component-item">Aluminium Sheets</span>
+              <span class="component-item">Jumper Wires</span>
+              <span class="component-item">10W Speaker</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Contribution & Role</h4>
+            <p><strong>Aaditya Bardhan worked as Team Head.</strong> Led the project as Team Head, contributing to project planning, literature study, prototype thinking, component selection, team coordination, and final presentation.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Outcome</h4>
+            <p>The project demonstrated a practical student-level mechanical prototype for water-surface cleaning and showed how mechanical design, basic electronics, sustainability, and teamwork can be combined to address environmental problems.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Limitations</h4>
+            <ul>
+              <li>Connectivity may be weak in remote areas.</li>
+              <li>Mesh size needs improvement for better waste collection.</li>
+              <li>The system may not efficiently distinguish between aquatic life and garbage.</li>
+              <li>More field trials are needed to calculate real-world efficiency.</li>
+            </ul>
+          </div>
+
+          <div class="detail-block" style="margin-bottom: 0;">
+            <h4>Future Improvements</h4>
+            <ul>
+              <li>Improve wireless connectivity.</li>
+              <li>Optimize mesh size.</li>
+              <li>Add vision-based garbage detection.</li>
+              <li>Improve waterproofing.</li>
+              <li>Improve battery management.</li>
+              <li>Add autonomous navigation in future versions.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT CARD 2 — PLABRICKS -->
+      <div class="project-card card-construction" id="card-plabricks">
+        <div>
+          <span class="project-status">Ideathon Winner | Sustainability Project</span>
+          <h3>Plabricks – Waste Plastic Construction Block</h3>
+          <span class="project-subtitle">Recycled Plastic-Based Block for Sustainable Construction</span>
+          
+          <p class="project-summary">
+            Plabricks is a sustainability-focused materials project that investigates how unrecycled plastic waste can be converted into construction blocks by combining shredded plastic with bitumen, cement, M-sand, and crushed stone aggregates.
+          </p>
+
+          <div class="project-tags">
+            <span class="tag highlight">Waste Plastic</span>
+            <span class="tag">Sustainable Construction</span>
+            <span class="tag highlight">Materials Engineering</span>
+            <span class="tag">Recycling</span>
+            <span class="tag highlight">SDG 13</span>
+            <span class="tag">Ideathon Winner</span>
+            <span class="tag">Mechanical Engineering</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn-toggle" aria-expanded="false" data-target="details-plabricks">View Overview</button>
+        </div>
+
+        <!-- Expanded Details Area -->
+        <div class="project-details" id="details-plabricks">
+          <div class="detail-block">
+            <h4>Overview</h4>
+            <p>Plabricks is a sustainability-focused engineering project developed under the SPARK / IUCEE RVCE Student Chapter context. The project explores how waste plastic can be reused in construction blocks by replacing part of the fine particles with shredded plastic. The idea focuses on recycling and waste management by converting plastic waste into useful block-like construction material. The project is aligned with SDG 13: Climate Action.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Problem</h4>
+            <p>Only a portion of plastic waste is recycled, while a large amount remains unrecycled and continues to accumulate across the landscape. This creates environmental pressure, landfill issues, and circular economy challenges.</p>
+            <ul>
+              <li>Low plastic recycling rate</li>
+              <li>High unrecycled plastic accumulation</li>
+              <li>Lack of recycling infrastructure</li>
+              <li>Landfill space constraints</li>
+              <li>Single-use plastic culture</li>
+              <li>Environmental impact of plastic waste</li>
+            </ul>
+          </div>
+
+          <div class="detail-block">
+            <h4>Existing Solutions Studied</h4>
+            <p>The project considered existing plastic reuse solutions to position Plabricks as a construction-material-focused reuse idea:</p>
+            <div class="component-list">
+              <span class="component-item">3D printed furniture</span>
+              <span class="component-item">Plastic tennis shoes</span>
+              <span class="component-item">Fuel from plastic</span>
+              <span class="component-item">Plastic roads</span>
+              <span class="component-item">Plastic wood composite</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Proposed Solution</h4>
+            <p>The proposed solution is to investigate the characteristics of concrete/construction blocks made by using waste plastic in place of some fine particles. The goal is to create a useful block material while reducing plastic waste.</p>
+            <div class="component-list">
+              <span class="component-item">Shredded plastic</span>
+              <span class="component-item">Bitumen</span>
+              <span class="component-item">Cement</span>
+              <span class="component-item">M-sand</span>
+              <span class="component-item">3mm crushed stones / aggregates</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Methodology</h4>
+            <ol>
+              <li><strong>Plastic Shredding:</strong> Waste plastic is shredded into smaller particles.</li>
+              <li><strong>Bitumen Heating:</strong> Solid bitumen is heated and converted into liquid form.</li>
+              <li><strong>Plastic Mixing:</strong> Shredded plastic is gradually added to the heated bitumen with continuous mixing to avoid lumps.</li>
+              <li><strong>Cement Addition:</strong> A measured quantity of cement is added to harden and bind the materials.</li>
+              <li><strong>M-Sand Addition:</strong> M-sand is added to increase strength.</li>
+              <li><strong>Crushed Stone Addition:</strong> 3mm crushed stones are added to improve integrity of the mixture.</li>
+              <li><strong>Moulding:</strong> The prepared mixture is poured into moulds.</li>
+              <li><strong>Drying:</strong> The moulded block is left for drying for approximately 5 to 6 hours.</li>
+            </ol>
+          </div>
+
+          <div class="detail-block">
+            <h4>Testing Methods Considered & Evaluated</h4>
+            <div class="detail-grid">
+              <div class="metric-card">
+                <div class="metric-label">Nondestructive Testing</div>
+                <div class="metric-value">Ultrasonic Pulse Velocity Meter</div>
+              </div>
+              <div class="metric-card orange">
+                <div class="metric-label">Surface Hardness</div>
+                <div class="metric-value">Rebound Hammer Test</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Mechanical Strength</div>
+                <div class="metric-value">Universal Testing Machine (UTM)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Result & Strength Comparison</h4>
+            <p>The presentation compared compressive strength values of different block grades and the developed block. <em>The developed block showed a reported compressive strength comparison value of 3 in the project result chart.</em></p>
+            <div class="detail-grid">
+              <div class="metric-card">
+                <div class="metric-label">Grade A Block</div>
+                <div class="metric-value">3.98</div>
+              </div>
+              <div class="metric-card orange">
+                <div class="metric-label">Our Block (Plabricks)</div>
+                <div class="metric-value">3.0</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Grade B Block</div>
+                <div class="metric-value">2.0</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Grade C Block</div>
+                <div class="metric-value">0.98</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Project Focus & Parameters</h4>
+            <div class="detail-grid">
+              <div class="metric-card orange">
+                <div class="metric-label">Primary Focus</div>
+                <div class="metric-value">Waste Plastic Reuse</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Theme</div>
+                <div class="metric-value">Sustainable Construction</div>
+              </div>
+              <div class="metric-card orange">
+                <div class="metric-label">Target Goal</div>
+                <div class="metric-value">SDG 13: Climate Action</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Drying Time</div>
+                <div class="metric-value">5–6 Hours</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Engineering Relevance</h4>
+            <div class="component-list">
+              <span class="component-item">Materials engineering</span>
+              <span class="component-item">Sustainable construction</span>
+              <span class="component-item">Waste plastic reuse</span>
+              <span class="component-item">Bitumen-based material mixing</span>
+              <span class="component-item">Strength testing</span>
+              <span class="component-item">Construction block development</span>
+              <span class="component-item">Circular economy thinking</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Aaditya’s Role & Contribution</h4>
+            <p><strong>Role: Team Member / Project Contributor.</strong> Aaditya contributed to the Plabricks innovation project, which was associated with his AVISHKAR MANTHAN 2023 1st position achievement at MCC, Hassan, Karnataka.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Outcome</h4>
+            <p>The project demonstrated how waste plastic can be explored as a component in construction block development. It reflects Aaditya’s interest in sustainability, materials engineering, recycling-based innovation, and practical problem solving.</p>
+          </div>
+
+          <div class="detail-block" style="margin-bottom: 0;">
+            <h4>Future Improvements</h4>
+            <div class="component-list">
+              <span class="component-item">Improve material ratio optimization</span>
+              <span class="component-item">Conduct more repeated strength tests</span>
+              <span class="component-item">Compare durability under different conditions</span>
+              <span class="component-item">Test water absorption and thermal behavior</span>
+              <span class="component-item">Study long-term structural reliability</span>
+              <span class="component-item">Improve surface finish and moulding process</span>
+              <span class="component-item">Explore scalability for low-cost applications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT CARD 3 — NANOPARTICLES FOR ELECTRODE APPLICATION -->
+      <div class="project-card card-nano" id="card-nano">
+        <div>
+          <span class="project-status">Internship Project | Materials & Energy Storage</span>
+          <h3>Synthesis and Characterization of Nanoparticles</h3>
+          <span class="project-subtitle">ZrSiO₄ Nanoparticles for Electrode Application</span>
+          
+          <p class="project-summary">
+            A materials research internship project focused on synthesizing and characterizing zirconium silicate nanoparticles for electrode-related supercapacitor applications.
+          </p>
+
+          <div class="project-tags">
+            <span class="tag highlight">Nanomaterials</span>
+            <span class="tag">ZrSiO₄</span>
+            <span class="tag highlight">Electrode Application</span>
+            <span class="tag">Supercapacitor</span>
+            <span class="tag">Materials Research</span>
+            <span class="tag">XRD</span>
+            <span class="tag">SEM</span>
+            <span class="tag">EDX</span>
+            <span class="tag">FTIR</span>
+            <span class="tag highlight">CV</span>
+            <span class="tag">GCD</span>
+            <span class="tag">EIS</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn-toggle" aria-expanded="false" data-target="details-nano">View Overview</button>
+        </div>
+
+        <!-- Expanded Details Area -->
+        <div class="project-details" id="details-nano">
+          <div class="detail-block">
+            <h4>Overview</h4>
+            <p>This internship project focused on the synthesis, characterization, and electrochemical application of zirconium silicate nanoparticles as electrode material for supercapacitor-related energy storage applications.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Context</h4>
+            <p>With the growing demand for high-performance energy storage systems, supercapacitors are important because of their fast charge-discharge capability, high power density, and long cycle life. The project explored ZrSiO₄ nanoparticles as a potential cathode/electrode material.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Organization / Lab</h4>
+            <p><strong>Centre of Excellence in Materials Fabrication and Characterization, RV College of Engineering.</strong></p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Problem</h4>
+            <p>Energy storage devices require electrode materials with good electrochemical behavior, stability, and efficient charge storage capability. Nanomaterials are studied because nanoscale particles can improve surface area, ion diffusion, and electrode-electrolyte interaction.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Methodology & Synthesis Approach</h4>
+            <p>The project used a nitrate-based sol-gel / auto-combustion synthesis approach:</p>
+            <div class="method-timeline">
+              <div class="timeline-step"><strong>Step 1 //</strong> Literature review and method selection</div>
+              <div class="timeline-step"><strong>Step 2 //</strong> Precursor selection</div>
+              <div class="timeline-step"><strong>Step 3 //</strong> Stoichiometric calculation</div>
+              <div class="timeline-step"><strong>Step 4 //</strong> Homogeneous solution preparation</div>
+              <div class="timeline-step"><strong>Step 5 //</strong> Gel formation</div>
+              <div class="timeline-step"><strong>Step 6 //</strong> Auto-combustion reaction</div>
+              <div class="timeline-step"><strong>Step 7 //</strong> Calcination</div>
+              <div class="timeline-step"><strong>Step 8 //</strong> Nanoparticle powder formation</div>
+              <div class="timeline-step"><strong>Step 9 //</strong> Electrode slurry preparation</div>
+              <div class="timeline-step"><strong>Step 10 //</strong> Coating on current collector</div>
+              <div class="timeline-step"><strong>Step 11 //</strong> Drying and electrochemical testing</div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Materials & Core Focus</h4>
+            <div class="component-list">
+              <span class="component-item">Zirconium silicate / ZrSiO₄ nanoparticles</span>
+              <span class="component-item">Electrode material</span>
+              <span class="component-item">Conductive additive</span>
+              <span class="component-item">Polymer binder</span>
+              <span class="component-item">Current collector</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Characterization Techniques</h4>
+            <div class="metric-grid">
+              <div class="metric-card cyan">
+                <div class="metric-label">Structural Analysis</div>
+                <div class="metric-value">XRD</div>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; margin-bottom: 0;">Phase confirmation & crystal structure</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Surface Morphology</div>
+                <div class="metric-value">SEM</div>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; margin-bottom: 0;">Particle distribution & surface imaging</p>
+              </div>
+              <div class="metric-card cyan">
+                <div class="metric-label">Elemental Composition</div>
+                <div class="metric-value">EDX</div>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; margin-bottom: 0;">Quantitative elemental verification</p>
+              </div>
+              <div class="metric-card">
+                <div class="metric-label">Functional Group Analysis</div>
+                <div class="metric-value">FTIR</div>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; margin-bottom: 0;">Chemical bonding & molecular vibrations</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Electrochemical Evaluation</h4>
+            <div class="sensor-grid">
+              <span class="tech-chip">Cyclic Voltammetry / CV</span>
+              <span class="tech-chip">Galvanostatic Charge-Discharge / GCD</span>
+              <span class="tech-chip">Electrochemical Impedance Spectroscopy / EIS</span>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h4>Engineering Relevance</h4>
+            <p>This project connects mechanical/materials engineering with nanotechnology, energy storage systems, electrode fabrication, material characterization, and experimental research methods.</p>
+          </div>
+
+          <div class="detail-block">
+            <h4>Aaditya’s Role & Contribution</h4>
+            <p><strong>Intern / project contributor in materials fabrication and characterization.</strong> Gained hands-on exposure to nanomaterial synthesis, characterization workflow, electrode application study, lab safety, experimental documentation, and technical reporting.</p>
+          </div>
+
+          <div class="detail-block" style="margin-bottom: 0;">
+            <h4>Outcome</h4>
+            <p>The project strengthened Aaditya’s understanding of materials research, nanomaterial synthesis, characterization methods, and energy storage applications.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Project Skills / Engineering Themes Strip -->
+    <section class="engineering-themes-strip reveal">
+      <h3>Core Engineering Disciplines & Competencies</h3>
+      <div class="themes-grid">
+        <span class="theme-pill orange">Prototype Development</span>
+        <span class="theme-pill">Sustainable Engineering</span>
+        <span class="theme-pill">Materials Characterization</span>
+        <span class="theme-pill orange">Energy Storage</span>
+        <span class="theme-pill">Predictive Maintenance</span>
+        <span class="theme-pill orange">Machine Learning for Mechanical Systems</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-info">
+        <a href="index.html" class="footer-logo">AB // MECH-ENG</a>
+        <p class="footer-desc">
+          Final-Year Mechanical Engineering Student at RV College of Engineering, Bengaluru. Focused on building mechanical prototypes, conducting advanced materials research, and implementing AI-assisted engineering workflows.
+        </p>
+      </div>
+      <div class="footer-links-col">
+        <div class="footer-heading">Quick Navigation</div>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <div class="footer-heading">Connect & Network</div>
+        <ul class="footer-list">
+          <li><a href="mailto:aadityabardhan.me22@rvce.edu.in">Academic Email</a></li>
+          <li><a href="https://linkedin.com/in/aaditya-bardhan" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
+          <li><a href="https://github.com/aadityabardhan" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 Aaditya Bardhan. Built with HTML5, CSS3, and Vanilla JS.</div>
+      <div class="status-indicator">
+        <span class="status-dot"></span>
+        <span>STATUS: OPEN FOR OPPORTUNITIES</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/projects.js"></script>
+</body>
+</html>

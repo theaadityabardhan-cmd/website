@@ -1,0 +1,182 @@
+/* ==================================================
+   CONTACT PAGE STYLES
+================================================== */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3.5rem;
+  align-items: flex-start;
+  margin-bottom: 4rem;
+}
+
+/* Left Side: Contact Cards */
+.contact-info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-metal);
+  border-left: 4px solid var(--teal);
+  padding: 1.75rem 2rem;
+  border-radius: 4px;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.contact-card:hover {
+  border-left-color: var(--safety-orange);
+  transform: translateX(6px);
+  background: linear-gradient(90deg, rgba(255, 138, 31, 0.06) 0%, var(--bg-card) 100%);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.contact-card-icon {
+  width: 44px;
+  height: 44px;
+  background: rgba(31, 122, 122, 0.15);
+  border: 1px solid var(--teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-tech);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2ed1d1;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.contact-card:hover .contact-card-icon {
+  background: rgba(255, 138, 31, 0.15);
+  border-color: var(--safety-orange);
+  color: var(--safety-orange);
+}
+
+.contact-card-content h3 {
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  color: var(--steel-grey);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.35rem;
+}
+
+.contact-card-content p,
+.contact-card-content a {
+  font-size: 1.15rem;
+  color: var(--text-main);
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.contact-card-content a:hover {
+  color: var(--safety-orange);
+}
+
+/* Right Side: Form Terminal */
+.contact-form-panel {
+  background: rgba(10, 25, 47, 0.7);
+  border: 1px solid rgba(18, 60, 105, 0.8);
+  border-radius: 4px;
+  padding: 3rem;
+  position: relative;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.contact-form-panel::before {
+  content: 'TERMINAL // COMM-PORT-8080';
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-family: var(--font-tech);
+  font-size: 0.75rem;
+  color: var(--steel-grey);
+  letter-spacing: 1px;
+}
+
+.form-group {
+  margin-bottom: 1.75rem;
+}
+
+.form-label {
+  display: block;
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  color: var(--text-main);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.form-label span {
+  color: var(--safety-orange);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  background: rgba(7, 9, 12, 0.8);
+  border: 1px solid var(--border-metal);
+  border-radius: 2px;
+  padding: 1rem 1.25rem;
+  color: var(--text-main);
+  font-family: var(--font-main);
+  font-size: 1rem;
+  transition: all var(--transition-fast);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--safety-orange);
+  box-shadow: 0 0 15px rgba(255, 138, 31, 0.2);
+  background: #07090c;
+}
+
+.form-textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* Success Message Box */
+.form-success-message {
+  display: none;
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: rgba(0, 255, 102, 0.1);
+  border: 1px solid #00ff66;
+  color: #00ff66;
+  font-family: var(--font-tech);
+  font-size: 0.95rem;
+  border-radius: 2px;
+  align-items: center;
+  gap: 12px;
+  animation: fadeIn 0.4s ease;
+}
+
+.form-success-message.active {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 992px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-form-panel {
+    padding: 1.75rem;
+  }
+}

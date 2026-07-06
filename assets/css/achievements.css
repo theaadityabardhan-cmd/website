@@ -1,0 +1,184 @@
+/* ==================================================
+   ACHIEVEMENTS, PUBLICATIONS & CERTIFICATIONS STYLES
+================================================== */
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 5rem;
+}
+
+.achievement-card {
+  position: relative;
+  padding: 2.25rem 2rem;
+  background: linear-gradient(135deg, rgba(255, 138, 31, 0.08) 0%, var(--bg-card) 100%);
+  border: 1px solid rgba(255, 138, 31, 0.25);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all var(--transition-fast);
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--safety-orange);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 138, 31, 0.15);
+}
+
+.achievement-badge-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-tech);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--safety-orange);
+  background: rgba(255, 138, 31, 0.15);
+  padding: 4px 10px;
+  border-radius: 2px;
+  width: fit-content;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.achievement-title {
+  font-size: 1.35rem;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.achievement-desc {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.achievement-footer {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(255, 255, 255, 0.1);
+  font-family: var(--font-tech);
+  font-size: 0.75rem;
+  color: var(--steel-grey);
+}
+
+/* Publications Panel */
+.publication-card {
+  background: linear-gradient(90deg, rgba(18, 60, 105, 0.2) 0%, var(--bg-card) 100%);
+  border: 1px solid rgba(18, 60, 105, 0.6);
+  border-left: 4px solid var(--blueprint-blue);
+  padding: 2.5rem;
+  border-radius: 4px;
+  margin-bottom: 4rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: center;
+}
+
+.publication-card:hover {
+  border-left-color: var(--safety-orange);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.pub-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  color: var(--teal);
+  margin-bottom: 0.75rem;
+}
+
+.pub-title {
+  font-size: 1.6rem;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+}
+
+.pub-desc {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 800px;
+}
+
+/* Certifications Grid */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.cert-card {
+  padding: 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-metal);
+  border-radius: 4px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cert-card::after {
+  content: 'CERTIFIED // MECH-DIGITAL';
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-family: var(--font-tech);
+  font-size: 0.65rem;
+  color: var(--steel-grey);
+  letter-spacing: 1px;
+}
+
+.cert-provider {
+  font-family: var(--font-tech);
+  font-size: 0.85rem;
+  color: var(--amber);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.cert-title {
+  font-size: 1.35rem;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.cert-duration {
+  font-family: var(--font-tech);
+  font-size: 0.8rem;
+  color: var(--steel-grey);
+  margin-bottom: 1rem;
+}
+
+.cert-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+  .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .publication-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .achievements-grid,
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+  .publication-card {
+    padding: 1.5rem;
+  }
+}
