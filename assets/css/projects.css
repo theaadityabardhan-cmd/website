@@ -544,7 +544,8 @@
   .project-showcase {
     grid-template-columns: 1fr;
   }
-  .project-card.expanded {
+  .project-card.expanded,
+  .project-card:last-child:nth-child(odd) {
     grid-column: span 1;
   }
 }
@@ -561,5 +562,29 @@
   }
   .featured-project h2 {
     font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-project,
+  .project-card {
+    padding: 1.25rem;
+  }
+  .featured-project h2 {
+    font-size: 1.45rem;
+  }
+  .project-card h3 {
+    font-size: 1.35rem;
+  }
+  .card-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btn-toggle, .btn-secondary {
+    width: 100%;
+    text-align: center;
+  }
+  .engineering-themes-strip {
+    padding: 1.5rem;
   }
 }

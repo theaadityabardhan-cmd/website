@@ -183,3 +183,19 @@
     padding: 1.5rem;
   }
 }
+
+@media (max-width: 480px) {
+  .timeline-content {
+    padding: 1.25rem;
+  }
+  .timeline-title {
+    font-size: 1.25rem;
+  }
+  .timeline-item {
+    padding-left: 35px;
+  }
+  .timeline-container::before,
+  .timeline-node {
+    left: 14px;
+  }
+}
