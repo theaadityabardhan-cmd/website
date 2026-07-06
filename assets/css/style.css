@@ -77,6 +77,12 @@ html {
   font-size: 16px;
   background-color: var(--bg-main);
   color: var(--text-main);
+  overflow-x: hidden;
+  max-width: 100%;
+  width: 100%;
+  position: relative;
+  touch-action: pan-y;
+  overscroll-behavior-x: none;
 }
 
 body {
@@ -85,10 +91,14 @@ body {
   color: var(--text-main);
   line-height: 1.6;
   overflow-x: hidden;
+  max-width: 100%;
+  width: 100%;
   position: relative;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  touch-action: pan-y;
+  overscroll-behavior-x: none;
 }
 
 /* Custom Scrollbar */
@@ -211,15 +221,17 @@ body {
 
 @media (max-width: 768px) {
   .gear-system, .machine-assembly {
-    width: 95vw;
-    right: -35%;
+    width: 80%;
+    max-width: 350px;
+    right: -10%;
     top: 10%;
     opacity: 0.16;
   }
 
   .robotic-arm-system {
-    width: 110vw;
-    left: -40%;
+    width: 80%;
+    max-width: 350px;
+    left: -10%;
     bottom: 5%;
     opacity: 0.12;
   }
